@@ -43,7 +43,7 @@ export const About = () => {
             <h1 className='text-ink text-3xl font-extrabold md:text-5xl'>Tools I Use</h1>
 
             {/* icons: iisang container, nag-wrap automatically */}
-            <div className='flex flex-wrap justify-center gap-3 md:justify-center md:gap-4'>
+            <div className='flex flex-wrap gap-3 justify-center xl:justify-start md:gap-4'>
 
               {/* first row of icons */}
               <div className='relative flex h-20 w-20 items-center justify-center rounded-full bg-accent-two md:h-28 md:w-28'>
