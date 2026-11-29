@@ -1,5 +1,51 @@
 @import "tailwindcss";
 
+html {
+  scroll-behavior: smooth;
+}
+
+/* scroll behavior */
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(60px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.reveal {
+  animation: reveal linear both;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+
+/* para sa laoding screen na stowberi */
+@keyframes bounce-smooth {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes load {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+/* para to sa scroll progress sa taas, hihi*/
+@keyframes grow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+.progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 4px;
+  width: 100%;
+  background: var(--color-accent-one);
+  transform-origin: left;
+  animation: grow linear;
+  animation-timeline: scroll();
+  z-index: 60;
+}
+
 @theme {
   /* colors */
   --color-primary: #C6FFA0;
@@ -10,4 +56,25 @@
 
   /* font */
   --font-sans: Segoe UI, sans-serif;
+
+  --animate-marquee: marquee 60s linear infinite;
+  --animate-rise: rise 0.6s ease-out both;
+  --animate-pop: pop 0.4s ease-out both;
 }
+
+/* animation ng components sa may hero section */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pop {
+  from { opacity: 0; transform: scale(0); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* forda marquee 'to sa baba ng pic ko sa hero section */
+@keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }

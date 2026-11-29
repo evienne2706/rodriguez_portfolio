@@ -8,15 +8,16 @@ export const Projects = () => {
         <section id='Projects' className='bg-secondary px-9 py-17 md:py-25'>
             
             {/*parent container ng lahats*/}
-            <div className='mx-auto w-fit max-w-full'>
+            <div className='reveal mx-auto w-fit max-w-full'>
 
-               <h1 className='text-ink font-extrabold pb-4 md:pb-8 text-3xl md:text-5xl'>Projects</h1>
+               <h1 className='text-ink font-extrabold mb-4 md:mb-8 text-3xl md:text-7xl w-fit border-b-4 border-accent-two pb-4'>Projects</h1>
 
                 {/*container ng mga projects ko*/}
-               <div className='flex flex-col justify-center gap-5 pb-5 md:flex-row md:flex-wrap'>
+                <div className='flex flex-col items-center md:flex-row md:flex-wrap md:items-start justify-center gap-5 pb-5'>
 
                     {/*philosophy poster card*/}
-                    <div className='bg-accent-one rounded-4xl p-6 w-70 h-130 md:w-80 md:h-140'>
+                    <div className='flex flex-col bg-accent-one rounded-4xl p-6 w-full max-w-70 md:max-w-80 border-4 border-ink 
+                       shadow-[8px_8px_0_0_var(--color-ink)] transition duration-300 hover:border-accent-two hover:shadow-[8px_8px_0_0_var(--color-accent-two)]'>
                         <img src={philoPoster} alt='philo-poster' className='rounded-4xl mb-3 shadow-xl' />  
                         
                         <h3 className='bg-accent-two text-secondary py-1 rounded-4xl font-bold text-center md:text-lg'>
@@ -38,13 +39,15 @@ export const Projects = () => {
                             </h3>
                         </div>
 
-                        <h3 className='bg-secondary text-center font-bold rounded-4xl mx-auto mt-2 p-0.5 w-23 md:w-27 md:text-lg'>
-                            Drawing
-                        </h3>    
+                        <a href='https://drive.google.com/file/d/1_13ETh4ffIKzAnS6_7m6u8HyPA7M7LQM/view?usp=drive_link' target='_blank' rel='noopener noreferrer'
+                            className='block bg-secondary text-center font-bold rounded-4xl mx-auto mt-2 p-0.5 w-23 md:w-27 md:text-lg transition duration-300 hover:bg-accent-two hover:text-secondary'>
+                                Drawing
+                        </a>    
                     </div>
 
                     {/*cvsu 101 poster card*/}
-                    <div className='bg-accent-one rounded-4xl p-6 w-70 h-152 md:w-80 md:h-173'>
+                    <div className='flex flex-col bg-accent-one rounded-4xl p-6 w-full max-w-70 md:max-w-80 border-4 border-ink 
+                       shadow-[8px_8px_0_0_var(--color-ink)] transition duration-300 hover:border-accent-two hover:shadow-[8px_8px_0_0_var(--color-accent-two)]'>
                         <img src={cvsuPoster} alt='philo-poster' className='rounded-4xl mb-3 shadow-xl' />  
                         
                         <h3 className='bg-accent-two text-secondary py-1 rounded-4xl font-bold text-center md:text-lg'>
@@ -65,13 +68,15 @@ export const Projects = () => {
                             </h3>
                         </div>
 
-                        <h3 className='bg-secondary text-center font-bold rounded-4xl mx-auto mt-2 p-0.5 w-23 md:w-27 md:text-lg'>
-                            Drawing
-                        </h3>    
+                        <a href='https://drive.google.com/file/d/1O65pFVdDr1gjJwDYYuoKSCG28fGMJRjs/view?usp=drive_link' target='_blank' rel='noopener noreferrer'
+                            className='block bg-secondary text-center font-bold rounded-4xl mx-auto mt-2 p-0.5 w-23 md:w-27 md:text-lg transition duration-300 hover:bg-accent-two hover:text-secondary'>
+                                Drawing
+                        </a>       
                     </div>
 
                     {/*nic nac noe card*/}
-                    <div className='bg-accent-one rounded-4xl p-6 w-70 h-117 md:w-80 md:h-133'>
+                    <div className='flex flex-col bg-accent-one rounded-4xl p-6 w-full max-w-70 md:max-w-80 border-4 border-ink 
+                       shadow-[8px_8px_0_0_var(--color-ink)] transition duration-300 hover:border-accent-two hover:shadow-[8px_8px_0_0_var(--color-accent-two)]'>
                         <img src={nicnacnoe} alt='philo-poster' className='rounded-4xl mb-3 shadow-xl' />  
                         
                         <h3 className='bg-accent-two text-secondary py-1 rounded-4xl font-bold text-center md:text-lg'>
@@ -92,13 +97,15 @@ export const Projects = () => {
                             </h3>
                         </div>
 
-                        <h3 className='bg-secondary text-center font-bold rounded-4xl mx-auto mt-2 p-0.5 w-23 md:w-27 md:text-lg'>
-                            Source
-                        </h3>    
+                        <a href='https://github.com/archibb/nic-nac-noe' target='_blank' rel='noopener noreferrer'
+                            className='block bg-secondary text-center font-bold rounded-4xl mx-auto mt-2 p-0.5 w-23 md:w-27 md:text-lg transition duration-300 hover:bg-accent-two hover:text-secondary'>
+                                Source
+                        </a>       
                     </div>
                        
                     {/*poverty poster*/}
-                    <div className='bg-accent-one rounded-4xl p-6 w-70 h-157 md:w-80 md:h-178'>
+                    <div className='flex flex-col bg-accent-one rounded-4xl p-6 w-full max-w-70 md:max-w-80 border-4 border-ink 
+                       shadow-[8px_8px_0_0_var(--color-ink)] transition duration-300 hover:border-accent-two hover:shadow-[8px_8px_0_0_var(--color-accent-two)]'>
                         <img src={povertyPoster} alt='philo-poster' className='rounded-4xl mb-3 shadow-xl' />  
                         
                         <h3 className='bg-accent-two text-secondary py-1 rounded-4xl font-bold text-center md:text-lg'>
@@ -119,9 +126,10 @@ export const Projects = () => {
                             </h3>
                         </div>
 
-                        <h3 className='bg-secondary text-center font-bold rounded-4xl mx-auto mt-2 p-0.5 w-23 md:w-27 md:text-lg'>
-                            Digital
-                        </h3>    
+                        <a href='https://drive.google.com/file/d/1671YBT3YJhmjQUBivLixb9LDa9zQQlms/view?usp=drive_link' target='_blank' rel='noopener noreferrer'
+                            className='block bg-secondary text-center font-bold rounded-4xl mx-auto mt-2 p-0.5 w-23 md:w-27 md:text-lg transition duration-300 hover:bg-accent-two hover:text-secondary'>
+                                Digital
+                        </a>        
                     </div>
 
                </div>
