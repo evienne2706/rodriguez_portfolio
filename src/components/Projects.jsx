@@ -10,7 +10,7 @@ export const Projects = () => {
             {/*parent container ng lahats*/}
             <div className='reveal mx-auto w-fit max-w-full'>
 
-               <h1 className='text-ink font-extrabold mb-4 md:mb-8 text-3xl md:text-7xl w-fit border-b-4 border-accent-two pb-4'>Projects</h1>
+               <h1 className='text-ink font-extrabold mb-4 md:mb-8 text-3xl md:text-7xl w-fit border-b-4 border-accent-two pb-1 md:pb-4'>Projects</h1>
 
                 {/*container ng mga projects ko*/}
                 <div className='flex flex-col items-center md:flex-row md:flex-wrap md:items-stretch justify-center gap-5 pb-5'>

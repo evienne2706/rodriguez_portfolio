@@ -30,7 +30,7 @@ export const About = () => {
           
           {/* about section */}
           <div>
-            <h1 className='text-ink text-3xl font-extrabold md:text-6xl w-fit border-b-4 border-accent-two pb-2'>About</h1>
+            <h1 className='text-ink text-3xl font-extrabold md:text-6xl w-fit border-b-4 border-accent-two pb-1 md:pb-2'>About</h1>
             <p className='text-ink mt-4 text-justify md:text-2xl'>
               “I'm currently a 2nd year college student taking up BS Information Technology at 
               Cavite State University - Silang Campus. I love taking care of cattos and doggos sa campus
@@ -42,7 +42,7 @@ export const About = () => {
 
           {/* tools section */}
           <div className='flex flex-col gap-4'>
-            <h1 className='text-ink text-3xl font-extrabold md:text-6xl w-fit border-b-4 border-accent-two pb-2'>Tools I Use</h1>
+            <h1 className='text-ink text-3xl font-extrabold md:text-6xl w-fit border-b-4 border-accent-two pb-1 md:pb-2'>Tools I Use</h1>
 
             {/* icons: iisang container, nag-wrap automatically */}
             <div className='flex flex-wrap gap-3 justify-center xl:justify-start'>
