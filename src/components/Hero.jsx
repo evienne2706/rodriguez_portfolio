@@ -63,137 +63,105 @@ export const Hero = () => {
 
       {/* group 1 */}
       <div className='flex shrink-0 animate-marquee items-center gap-6 pr-6 font-bold text-ink md:text-xl'>
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
-        <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
-        <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
-        <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
-        <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
-        <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
-        <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
-        <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
-        <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
       </div>
 
-      {/* group 2: eksaktong kopya */}
+      {/* group 2 */}
       <div className='flex shrink-0 animate-marquee items-center gap-6 pr-6 font-bold text-ink md:text-xl'>
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        |<span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
+        <span className='whitespace-nowrap font-extrabold'>IT STUDENT</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
-        <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
-        <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
-        <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
-        <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
-        <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
-        <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
-        <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>IT STUDENT</span>
-        <img src={strawberry} alt='' className='h-6 w-6' />
-        <span className='whitespace-nowrap'>TRADITIONAL ARTIST</span>
+        <span className='whitespace-nowrap font-extrabold'>TRADITIONAL ARTIST</span>
         <img src={strawberry} alt='' className='h-6 w-6' />
       </div>
 

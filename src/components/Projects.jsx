@@ -13,7 +13,7 @@ export const Projects = () => {
                <h1 className='text-ink font-extrabold mb-4 md:mb-8 text-3xl md:text-7xl w-fit border-b-4 border-accent-two pb-4'>Projects</h1>
 
                 {/*container ng mga projects ko*/}
-                <div className='flex flex-col items-center md:flex-row md:flex-wrap md:items-start justify-center gap-5 pb-5'>
+                <div className='flex flex-col items-center md:flex-row md:flex-wrap md:items-stretch justify-center gap-5 pb-5'>
 
                     {/*philosophy poster card*/}
                     <div className='flex flex-col bg-accent-one rounded-4xl p-6 w-full max-w-70 md:max-w-80 border-4 border-ink 
@@ -24,7 +24,7 @@ export const Projects = () => {
                             Depiction of Life
                         </h3>     
 
-                        <h3 className='text-secondary text-center py-5 md:text-lg'>
+                        <h3 className='text-secondary text-center py-5 md:text-lg flex-1 flex items-center justify-center'>
                             A hand-crafted piece that reflects on how we depict life, 
                             using symbolism to show its meaning, struggles, and beauty, 
                             along with its lessons and experiences.
@@ -48,13 +48,13 @@ export const Projects = () => {
                     {/*cvsu 101 poster card*/}
                     <div className='flex flex-col bg-accent-one rounded-4xl p-6 w-full max-w-70 md:max-w-80 border-4 border-ink 
                        shadow-[8px_8px_0_0_var(--color-ink)] transition duration-300 hover:border-accent-two hover:shadow-[8px_8px_0_0_var(--color-accent-two)]'>
-                        <img src={cvsuPoster} alt='philo-poster' className='rounded-4xl mb-3 shadow-xl' />  
+                        <img src={cvsuPoster} alt='cvsu-poster' className='rounded-4xl mb-3 shadow-xl' />  
                         
                         <h3 className='bg-accent-two text-secondary py-1 rounded-4xl font-bold text-center md:text-lg'>
                             CVSU 101
                         </h3>     
 
-                        <h3 className='text-secondary text-center py-5 md:text-lg'>
+                        <h3 className='text-secondary text-center py-5 md:text-lg flex-1 flex items-center justify-center'>
                             A hand-drawn tribute to Cavite State University, capturing its identity, 
                             campus life, and the pride of being a Kabsuhenyo.
                         </h3>
@@ -77,13 +77,13 @@ export const Projects = () => {
                     {/*nic nac noe card*/}
                     <div className='flex flex-col bg-accent-one rounded-4xl p-6 w-full max-w-70 md:max-w-80 border-4 border-ink 
                        shadow-[8px_8px_0_0_var(--color-ink)] transition duration-300 hover:border-accent-two hover:shadow-[8px_8px_0_0_var(--color-accent-two)]'>
-                        <img src={nicnacnoe} alt='philo-poster' className='rounded-4xl mb-3 shadow-xl' />  
+                        <img src={nicnacnoe} alt='nicnacnoe-game' className='rounded-4xl mb-3 shadow-xl' />  
                         
                         <h3 className='bg-accent-two text-secondary py-1 rounded-4xl font-bold text-center md:text-lg'>
                             Nic Nac Noe Game
                         </h3>     
 
-                        <h3 className='text-secondary text-center py-5 md:text-lg'>
+                        <h3 className='text-secondary text-center py-5 md:text-lg flex-1 flex items-center justify-center'>
                             A two-player Tic-Tac-Toe game built with Java Swing, featuring a clickable 3x3 grid, 
                             automatic win/draw detection, and a reset button for new rounds.
                         </h3>
@@ -106,13 +106,13 @@ export const Projects = () => {
                     {/*poverty poster*/}
                     <div className='flex flex-col bg-accent-one rounded-4xl p-6 w-full max-w-70 md:max-w-80 border-4 border-ink 
                        shadow-[8px_8px_0_0_var(--color-ink)] transition duration-300 hover:border-accent-two hover:shadow-[8px_8px_0_0_var(--color-accent-two)]'>
-                        <img src={povertyPoster} alt='philo-poster' className='rounded-4xl mb-3 shadow-xl' />  
+                        <img src={povertyPoster} alt='poverty-poster' className='rounded-4xl mb-3 shadow-xl' />  
                         
                         <h3 className='bg-accent-two text-secondary py-1 rounded-4xl font-bold text-center md:text-lg'>
                             Chains of Poverty
                         </h3>     
 
-                        <h3 className='text-secondary text-center py-5 md:text-lg'>
+                        <h3 className='text-secondary text-center py-5 md:text-lg flex-1 flex items-center justify-center'>
                             A digital poster showing how globalization widens the North-South divide, 
                             contrasting wealth with struggle.
                         </h3>
